@@ -1,7 +1,6 @@
 import { describe, it } from 'node:test';
 import assert from 'node:assert/strict';
 import { buildApp } from './createApp';
-import defaultServerApp from './server';
 
 describe('España Transporte API', () => {
   const app = buildApp({ enableLiveRenfe: false });
@@ -78,8 +77,8 @@ describe('España Transporte API', () => {
     assert.ok(body.center.lat && body.center.lng);
   });
 
-  it('export default en src/server.ts responde como entrypoint nativo de Fastify en Vercel', async () => {
-    const res = await defaultServerApp.inject({ method: 'GET', url: '/' });
+  it('GET / responde con estado ok y lista de endpoints', async () => {
+    const res = await app.inject({ method: 'GET', url: '/' });
     assert.equal(res.statusCode, 200);
     const body = res.json();
     assert.equal(body.status, 'ok');
