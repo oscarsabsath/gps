@@ -5,7 +5,7 @@
   "scripts": {
     "dev": "tsx watch src/server.ts",
     "build": "tsc -p ../packages/shared/tsconfig.json && tsc -p tsconfig.json",
-    "start": "node dist/src/server.js",
+    "start": "node dist/server.js",
     "test": "tsx --test src/app.test.ts"
   },
   "dependencies": {
