@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "Transporte España",
+    "slug": "transporte-espana",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "transportees",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "es.transporte.app"
+    },
+    "android": {
+      "package": "es.transporte.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#0F172A"
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-router"
+    ]
+  }
+}

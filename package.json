@@ -1,0 +1,19 @@
+{
+  "name": "espana-transporte-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "App móvil y backend para transporte público de España: horarios, vías Renfe/Adif, dársenas de buses intermunicipales, mapas MapLibre e incidencias en tiempo real.",
+  "workspaces": [
+    "packages/shared",
+    "backend",
+    "mobile"
+  ],
+  "scripts": {
+    "dev:backend": "npm --workspace=backend run dev",
+    "dev:mobile": "npm --workspace=mobile run start",
+    "build:shared": "npm --workspace=packages/shared run build",
+    "build:backend": "npm --workspace=backend run build",
+    "test:backend": "npm --workspace=backend run test",
+    "typecheck:mobile": "npm --workspace=mobile run typecheck"
+  }
+}
