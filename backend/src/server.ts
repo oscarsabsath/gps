@@ -1,10 +1,11 @@
 import 'dotenv/config';
-import { buildApp } from './createApp';
+import Fastify from 'fastify';
+import { registerRoutes } from './createApp';
 
-const enableLiveRenfe = (process.env.ENABLE_LIVE_RENFE_GTFSRT ?? 'true') === 'true';
+const app = Fastify({ logger: false });
 
-const app = buildApp({
-  enableLiveRenfe,
+registerRoutes(app, {
+  enableLiveRenfe: (process.env.ENABLE_LIVE_RENFE_GTFSRT ?? 'true') === 'true',
   napApiKey: process.env.NAP_API_KEY,
 });
 

@@ -25,8 +25,7 @@ export interface AppConfig {
   napApiKey?: string;
 }
 
-export function buildApp(config?: AppConfig): FastifyInstance {
-  const app = Fastify({ logger: false });
+export function registerRoutes(app: FastifyInstance, config?: AppConfig): FastifyInstance {
   const service = new TransportService({
     enableLiveRenfe: config?.enableLiveRenfe ?? false,
     napApiKey: config?.napApiKey,
@@ -159,4 +158,9 @@ export function buildApp(config?: AppConfig): FastifyInstance {
   });
 
   return app;
+}
+
+export function buildApp(config?: AppConfig): FastifyInstance {
+  const app = Fastify({ logger: false });
+  return registerRoutes(app, config);
 }
