@@ -1,7 +1,7 @@
 import Fastify, { FastifyInstance } from 'fastify';
 import cors from '@fastify/cors';
 import { z } from 'zod';
-import { HealthResponse, IncidentSeverity, RegionId, TransportCategory } from '@transporte-es/shared';
+import type { HealthResponse, IncidentSeverity, RegionId, TransportCategory } from '@transporte-es/shared';
 import { TransportService } from './services/transportService';
 
 const RegionEnum = z.enum([

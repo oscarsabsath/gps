@@ -1,4 +1,4 @@
-import { ConnectorStatus } from '@transporte-es/shared';
+import type { ConnectorStatus } from '@transporte-es/shared';
 
 /**
  * Conector preparado para el Punto de Acceso Nacional de Transporte de España (NAP)

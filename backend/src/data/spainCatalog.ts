@@ -1,4 +1,4 @@
-import {
+import type {
   Incident,
   MapCorridor,
   RegionId,

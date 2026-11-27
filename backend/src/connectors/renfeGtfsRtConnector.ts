@@ -1,4 +1,4 @@
-import { ConnectorStatus, Incident, RegionId } from '@transporte-es/shared';
+import type { ConnectorStatus, Incident, RegionId } from '@transporte-es/shared';
 
 interface RenfeAlertEntity {
   id?: string;
