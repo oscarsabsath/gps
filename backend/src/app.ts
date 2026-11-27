@@ -36,6 +36,19 @@ export function buildApp(config?: AppConfig): FastifyInstance {
     origin: true,
   });
 
+  app.get('/', async () => ({
+    service: 'espana-transporte-api',
+    status: 'ok',
+    endpoints: [
+      '/api/health',
+      '/api/regions',
+      '/api/stations',
+      '/api/stations/:id/departures',
+      '/api/incidents',
+      '/api/map/overview',
+    ],
+  }));
+
   app.get('/api/health', async (): Promise<HealthResponse> => {
     return {
       ok: true,

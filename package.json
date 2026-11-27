@@ -9,6 +9,8 @@
     "mobile"
   ],
   "scripts": {
+    "postinstall": "npm --workspace=packages/shared run build",
+    "build": "npm run build:shared && npm run build:backend",
     "dev:backend": "npm --workspace=backend run dev",
     "dev:mobile": "npm --workspace=mobile run start",
     "build:shared": "npm --workspace=packages/shared run build",

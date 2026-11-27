@@ -158,7 +158,7 @@ export class TransportService {
     const stationIncidents = allIncidents.filter(
       (inc) =>
         inc.affectedStationIds.includes(station.id) ||
-        inc.affectedLines.some((line) => station.lines.includes(line))
+        inc.affectedLines.some((line: string) => station.lines.includes(line))
     );
 
     const sources = new Set<string>();
